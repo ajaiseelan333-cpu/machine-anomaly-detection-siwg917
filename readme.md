@@ -13,6 +13,14 @@
 
 ## 📌 System Overview
 
+**Live dashboard: machine running normally**
+
+![Dashboard – running normally](docs/dashboard_normal.png)
+
+**During the 1-minute calibration**
+
+![Dashboard – calibrating](docs/dashboard_calibrating.png)
+
 ```mermaid
 flowchart LR
     subgraph Board["SiWG917 Dev Kit"]
