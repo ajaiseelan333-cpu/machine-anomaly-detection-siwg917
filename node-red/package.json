@@ -1,0 +1,8 @@
+{
+  "name": "machine-anomaly-dashboard",
+  "private": true,
+  "dependencies": {
+    "node-red-dashboard": "~3.6.6",
+    "node-red-node-serialport": "~2.0.3"
+  }
+}

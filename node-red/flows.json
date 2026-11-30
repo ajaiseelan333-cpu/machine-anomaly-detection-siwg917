@@ -1,0 +1,382 @@
+[
+    {
+        "id": "b7c0de0000000000",
+        "type": "tab",
+        "label": "Machine monitor v3",
+        "disabled": false,
+        "info": "Dashboard: http://localhost:1880/monitor\nPhone: http://<laptop IP>:1880/remote"
+    },
+    {
+        "id": "sp00000000000002",
+        "type": "serial-port",
+        "name": "SiWx917 VCOM",
+        "serialport": "COM18",
+        "serialbaud": "115200",
+        "databits": "8",
+        "parity": "none",
+        "stopbits": "1",
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": "10000"
+    },
+    {
+        "id": "ut00000000000002",
+        "type": "ui_tab",
+        "name": "SiWx917",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ug00000000000021",
+        "type": "ui_group",
+        "name": "Environment",
+        "tab": "ut00000000000002",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ug00000000000022",
+        "type": "ui_group",
+        "name": "Motion (IMU)",
+        "tab": "ut00000000000002",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "b0a34fb7e8fec8b7",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "sp00000000000003",
+        "type": "serial-port",
+        "name": "SiWx917 VCOM",
+        "serialport": "COM18",
+        "serialbaud": "115200",
+        "databits": "8",
+        "parity": "none",
+        "stopbits": "1",
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": "10000"
+    },
+    {
+        "id": "wsl0000000000003",
+        "type": "websocket-listener",
+        "path": "/ws/machine",
+        "wholemsg": "false"
+    },
+    {
+        "id": "b7c0de0000000001",
+        "type": "serial-port",
+        "name": "SiWx917 VCOM",
+        "serialport": "COM18",
+        "serialbaud": "115200",
+        "databits": "8",
+        "parity": "none",
+        "stopbits": "1",
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": "10000"
+    },
+    {
+        "id": "b7c0de0000000002",
+        "type": "websocket-listener",
+        "path": "/ws/monitor3",
+        "wholemsg": "false"
+    },
+    {
+        "id": "b7c0de0000000003",
+        "type": "serial in",
+        "z": "b7c0de0000000000",
+        "name": "SiWx917 (COM18)",
+        "serial": "b7c0de0000000001",
+        "x": 150,
+        "y": 120,
+        "wires": [
+            [
+                "b7c0de0000000005"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000004",
+        "type": "websocket in",
+        "z": "b7c0de0000000000",
+        "name": "Dashboard buttons",
+        "server": "b7c0de0000000002",
+        "client": "",
+        "x": 150,
+        "y": 180,
+        "wires": [
+            [
+                "b7c0de0000000005"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000005",
+        "type": "function",
+        "z": "b7c0de0000000000",
+        "name": "Anomaly engine",
+        "func": "// =====================================================================\n//  Machine anomaly engine\n//  Input : JSON line from the SiWx917 board (serial) or \"relearn\" (dashboard)\n//  Output: one JSON string for the dashboard (websocket)\n// =====================================================================\n\n// ---- Settings: tune these for your machine --------------------------\nconst CFG = {\n  learnSamples: 30,                    // 30 x 2 s = 1 minute calibration (keep still)\n  deadAccel: 0.02,                     // g, smallest accel change shown (below = 0)\n  deadGyro: 1.5,                       // deg/s, smallest rotation shown (below = 0)\n  temp: { warnRise: 5, alarmRise: 10,  // degrees C above normal\n          warnAbs: 45, alarmAbs: 55,   // absolute limits in C\n          warnRatePerMin: 1.0 },       // fast heating, C per minute\n  hum:  { warn: 80 },                  // %RH, condensation risk\n  vib:  { warn: 0.10, alarm: 0.30 },   // g, movement away from normal position\n  rot:  { warn: 20, alarm: 60 },       // deg/s, shaking / rotation\n  snd:  { warnDb: 6, alarmDb: 12 },    // dB above normal sound (6 dB = twice as loud)\n  lux:  { changeRatio: 3.0, minLux: 20 },    // x normal light\n  // Power supply panel (PZEM-004T is offline, so values are simulated\n  // around the LED bulb's rating and labelled \"Simulated\" on the dashboard)\n  power: { volt: 240, voltJitter: 0.5,       // V, +/- fluctuation\n           amp: 0.045, ampJitter: 0.001,     // A\n           pf: 0.833, pfJitter: 0.005,       // 240 V x 0.045 A x 0.833 = 9 W\n           hz: 50, hzJitter: 0.05,\n           vMin: 220, vMax: 250 }            // supply voltage warning limits\n};\n\nfunction rnd(j) { return (Math.random() * 2 - 1) * j; }\n\n// Simulated PZEM reading: real-looking fluctuation when ON, all zero when OFF\nfunction powerReading(st) {\n  const P = CFG.power;\n  if (st.powerOn === false) return { v: 0, i: 0, p: 0, pf: 0, f: 0, e: st.kwh || 0 };\n  const v = P.volt + rnd(P.voltJitter);\n  const i = P.amp + rnd(P.ampJitter);\n  const pf = P.pf + rnd(P.pfJitter);\n  return { v: v, i: i, p: v * i * pf, pf: pf, f: P.hz + rnd(P.hzJitter), e: st.kwh || 0 };\n}\nfunction round(r) {\n  return { v: +r.v.toFixed(1), i: +r.i.toFixed(3), p: +r.p.toFixed(2),\n           pf: +r.pf.toFixed(2), f: +r.f.toFixed(2), e: +r.e.toFixed(5) };\n}\n\nconst AX = [\"ax\", \"ay\", \"az\", \"gx\", \"gy\", \"gz\"];\n\nfunction fresh() {\n  const st = { n: 0, nSnd: 0,\n           base: { t: 0, ax: 0, ay: 0, az: 0, gx: 0, gy: 0, gz: 0, lux: 0, snd: 0 },\n           mn: {}, mx: {}, dead: {},\n           hist: [], states: {}, events: [] };\n  AX.forEach(a => { st.mn[a] = Infinity; st.mx[a] = -Infinity; st.dead[a] = 0; });\n  return st;\n}\n\nlet st = context.get(\"st\") || fresh();\nconst now = Date.now();\n\n// ---- Command from the dashboard -------------------------------------\n// Power button from the dashboard or phone: only the power panel changes\nif (typeof msg.payload === \"string\" &&\n    (msg.payload.trim() === \"power:on\" || msg.payload.trim() === \"power:off\")) {\n  const on = msg.payload.trim() === \"power:on\";\n  if (st.powerOn !== on) {\n    st.powerOn = on;\n    st.events.unshift({ time: now, sensor: \"Power\", level: 0,\n                        text: on ? \"Machine switched ON from control panel\"\n                                 : \"Machine switched OFF from control panel\" });\n    st.events = st.events.slice(0, 40);\n  }\n  context.set(\"st\", st);\n  const last = context.get(\"last\");\n  if (!last) return null;                      // no sensor data yet\n  last.ts = now;\n  last.power = round(powerReading(st));\n  last.powerOn = st.powerOn;\n  if (on) { last.s.volt = { level: 0, text: \"Normal\" }; } else { last.s.volt = { level: -3, text: \"Switched off\" }; }\n  last.events = st.events;\n  msg.payload = JSON.stringify(last);\n  return msg;\n}\n\nif (typeof msg.payload === \"string\" &&\n    (msg.payload.trim() === \"calibrate\" || msg.payload.trim() === \"relearn\")) {\n  const keep = { powerOn: st.powerOn, kwh: st.kwh };\n  st = fresh();\n  st.powerOn = keep.powerOn;\n  st.kwh = keep.kwh;\n  st.events.unshift({ time: now, sensor: \"System\", level: 0,\n                      text: \"Calibration started: keep the machine still for one minute\" });\n  context.set(\"st\", st);\n  return null;\n}\n\n// ---- Parse the sensor line ------------------------------------------\nconst line = msg.payload.toString().trim();\nif (!line.startsWith(\"{\")) return null;          // skip BOOT: lines\nlet d;\ntry { d = JSON.parse(line); } catch (e) { return null; }\nif (typeof d.t !== \"number\") return null;\n\nconst hasImu = typeof d.ax === \"number\";\nconst hasLux = typeof d.lux === \"number\" && d.lux >= 0;\nconst hasSnd = typeof d.snd === \"number\" && isFinite(d.snd);\n\n// ---- Learn \"normal\" (running average) -------------------------------\nconst b = st.base;\nif (st.n < CFG.learnSamples) {\n  st.n++;\n  const k = 1 / st.n;\n  b.t += (d.t - b.t) * k;\n  if (hasImu) {\n    AX.forEach(a => {\n      b[a] += (d[a] - b[a]) * k;                       // average = zero point\n      if (d[a] < st.mn[a]) st.mn[a] = d[a];            // noise range while still\n      if (d[a] > st.mx[a]) st.mx[a] = d[a];\n    });\n    if (st.n === CFG.learnSamples) {                    // calibration finished\n      AX.forEach(a => {\n        const noise = (st.mx[a] - st.mn[a]) / 2;\n        const floor = a[0] === \"a\" ? CFG.deadAccel : CFG.deadGyro;\n        st.dead[a] = Math.max(noise * 1.5, floor);\n      });\n    }\n  }\n  if (hasLux) b.lux += (d.lux - b.lux) * k;\n}\nif (hasSnd && st.nSnd < CFG.learnSamples) {\n  st.nSnd++;\n  b.snd += (d.snd - b.snd) / st.nSnd;\n}\nconst learning = st.n < CFG.learnSamples;\n\n// ---- Derived values -------------------------------------------------\n// Calibrated motion: 0 at rest, anything else is movement\nconst cal = {};\nAX.forEach(a => {\n  if (!hasImu || learning) { cal[a] = 0; return; }\n  const v = d[a] - b[a];\n  cal[a] = Math.abs(v) < st.dead[a] ? 0 : v;\n});\nconst vib = hasImu ? Math.sqrt(cal.ax ** 2 + cal.ay ** 2 + cal.az ** 2) : null;\nconst rot = hasImu ? Math.sqrt(cal.gx ** 2 + cal.gy ** 2 + cal.gz ** 2) : null;\n\n// temperature rise rate over the last 5 minutes\nst.hist.push({ time: now, t: d.t });\nwhile (st.hist.length && now - st.hist[0].time > 5 * 60000) st.hist.shift();\nlet rate = 0;\nconst first = st.hist[0];\nif (first && now - first.time >= 60000) rate = (d.t - first.t) / ((now - first.time) / 60000);\n\n// ---- Power panel (simulated PZEM-004T) ------------------------------\nif (st.powerOn === undefined) st.powerOn = true;\nconst pw = powerReading(st);\nif (st.powerOn) st.kwh = (st.kwh || 0) + pw.p * 2 / 3600 / 1000;   // 2 s per reading\npw.e = st.kwh || 0;\n\n// ---- Rules: 0 = normal, 1 = warning, 2 = alarm ----------------------\nconst res = {};\nfunction set(key, level, text) { res[key] = { level, text }; }\n\nif (learning) {\n  [\"temp\", \"hum\", \"vib\", \"rot\", \"lux\"].forEach(k => set(k, -1, \"Calibrating\"));\n} else {\n  // Temperature\n  const rise = d.t - b.t;\n  if (d.t >= CFG.temp.alarmAbs || rise >= CFG.temp.alarmRise)\n    set(\"temp\", 2, \"Overheating: \" + d.t + \" \\u00B0C (\" + rise.toFixed(1) + \" \\u00B0C above normal)\");\n  else if (d.t >= CFG.temp.warnAbs || rise >= CFG.temp.warnRise)\n    set(\"temp\", 1, \"Running hot: \" + d.t + \" \\u00B0C (\" + rise.toFixed(1) + \" \\u00B0C above normal)\");\n  else if (rate >= CFG.temp.warnRatePerMin)\n    set(\"temp\", 1, \"Heating fast: +\" + rate.toFixed(1) + \" \\u00B0C per minute\");\n  else set(\"temp\", 0, \"Normal\");\n\n  // Humidity\n  if (d.h >= CFG.hum.warn) set(\"hum\", 1, \"High humidity: \" + d.h + \" %RH\");\n  else set(\"hum\", 0, \"Normal\");\n\n  // Vibration and rotation\n  if (vib === null) set(\"vib\", -2, \"No data\");\n  else if (vib >= CFG.vib.alarm) set(\"vib\", 2, \"Strong vibration: \" + vib.toFixed(2) + \" g\");\n  else if (vib >= CFG.vib.warn) set(\"vib\", 1, \"Vibration above normal: \" + vib.toFixed(2) + \" g\");\n  else set(\"vib\", 0, \"Normal\");\n\n  if (rot === null) set(\"rot\", -2, \"No data\");\n  else if (rot >= CFG.rot.alarm) set(\"rot\", 2, \"Heavy shaking: \" + rot.toFixed(0) + \" \\u00B0/s\");\n  else if (rot >= CFG.rot.warn) set(\"rot\", 1, \"Shaking detected: \" + rot.toFixed(0) + \" \\u00B0/s\");\n  else set(\"rot\", 0, \"Normal\");\n\n  // Light: used to detect an opened cover / door or a lamp failure\n  if (!hasLux) set(\"lux\", -2, \"No data\");\n  else {\n    const ref = Math.max(b.lux, CFG.lux.minLux);\n    if (d.lux >= ref * CFG.lux.changeRatio)\n      set(\"lux\", 1, \"Light increased: cover or door may be open\");\n    else if (b.lux >= CFG.lux.minLux && d.lux <= b.lux / CFG.lux.changeRatio)\n      set(\"lux\", 1, \"Light dropped: sensor covered or lamp off\");\n    else set(\"lux\", 0, \"Normal\");\n  }\n}\n\n// Supply voltage (fixed limits, so it works during calibration too)\nif (!st.powerOn) set(\"volt\", -3, \"Switched off\");\nelse if (pw.v < CFG.power.vMin || pw.v > CFG.power.vMax)\n  set(\"volt\", 1, \"Supply voltage out of range: \" + pw.v.toFixed(0) + \" V\");\nelse set(\"volt\", 0, \"Normal\");\n\n// Sound learns on its own because the microphone may be added later\nif (!hasSnd) set(\"snd\", -2, \"No microphone data\");\nelse if (st.nSnd < CFG.learnSamples) set(\"snd\", -1, \"Calibrating\");\nelse {\n  const above = d.snd - b.snd;\n  if (above >= CFG.snd.alarmDb) set(\"snd\", 2, \"Very loud: \" + above.toFixed(1) + \" dB above normal\");\n  else if (above >= CFG.snd.warnDb) set(\"snd\", 1, \"Unusual sound: \" + above.toFixed(1) + \" dB above normal\");\n  else set(\"snd\", 0, \"Normal\");\n}\n\n// ---- Events: log every change of state ------------------------------\nconst names = { temp: \"Temperature\", hum: \"Humidity\", vib: \"Vibration\",\n                rot: \"Rotation\", lux: \"Light\", snd: \"Sound\", volt: \"Voltage\" };\nObject.keys(res).forEach(k => {\n  const prev = st.states[k];\n  const cur = res[k].level;\n  if (prev !== undefined && prev !== cur && cur >= 0 && !(prev < 0 && cur === 0)) {\n    st.events.unshift({ time: now, sensor: names[k], level: cur,\n                        text: cur === 0 ? \"Back to normal\" : res[k].text });\n  }\n  st.states[k] = cur;\n});\nif (st.n === CFG.learnSamples && !st.learnedLogged) {\n  st.learnedLogged = true;\n  st.events.unshift({ time: now, sensor: \"System\", level: 0,\n                      text: \"Calibration done: motion set to zero, monitoring started\" });\n}\nst.events = st.events.slice(0, 40);\n\nlet overall = 0;   // switched-off (-3) never raises an alarm\nObject.keys(res).forEach(k => { if (res[k].level > overall) overall = res[k].level; });\n\ncontext.set(\"st\", st);\n\nconst out = {\n  ts: now,\n  learning: learning,\n  progress: Math.round(100 * st.n / CFG.learnSamples),\n  overall: overall,\n  v: { t: d.t, h: d.h, lux: hasLux ? d.lux : null,\n       vib: vib === null ? null : +vib.toFixed(3),\n       rot: rot === null ? null : +rot.toFixed(2),\n       snd: hasSnd ? d.snd : null,\n       cal: { ax: +cal.ax.toFixed(3), ay: +cal.ay.toFixed(3), az: +cal.az.toFixed(3),\n              gx: +cal.gx.toFixed(2), gy: +cal.gy.toFixed(2), gz: +cal.gz.toFixed(2) } },\n  base: { t: +b.t.toFixed(1), lux: Math.round(b.lux), snd: +b.snd.toFixed(1) },\n  rate: +rate.toFixed(2),\n  s: res,\n  events: st.events,\n  cfg: CFG,\n  power: round(pw),\n  powerOn: st.powerOn,\n  powerSimulated: true\n};\ncontext.set(\"last\", out);\nmsg.payload = JSON.stringify(out);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 150,
+        "wires": [
+            [
+                "b7c0de0000000006",
+                "b7c0de0000000007"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000006",
+        "type": "websocket out",
+        "z": "b7c0de0000000000",
+        "name": "To dashboard",
+        "server": "b7c0de0000000002",
+        "client": "",
+        "x": 650,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "b7c0de0000000007",
+        "type": "debug",
+        "z": "b7c0de0000000000",
+        "name": "Engine output",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 650,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "b7c0de0000000008",
+        "type": "http in",
+        "z": "b7c0de0000000000",
+        "name": "GET /monitor",
+        "url": "/monitor",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 150,
+        "y": 280,
+        "wires": [
+            [
+                "b7c0de0000000009"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000009",
+        "type": "template",
+        "z": "b7c0de0000000000",
+        "name": "Dashboard page",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "html",
+        "syntax": "plain",
+        "template": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Machine health monitor</title>\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link href=\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap\" rel=\"stylesheet\">\n<script src=\"https://cdn.jsdelivr.net/npm/chart.js@4.4.1\"></script>\n<style>\n  :root {\n    --paper: #E9EAE4;\n    --panel: #F7F7F3;\n    --ink: #1D272D;\n    --steel: #5B6B75;\n    --rule: #C9CCC4;\n    --ok: #2E8B74;\n    --warn: #D39B12;\n    --alarm: #C23B22;\n    --idle: #8C9AA3;\n    --body: \"Barlow\", \"Segoe UI\", Arial, sans-serif;\n    --num: \"Barlow Condensed\", \"Arial Narrow\", \"Segoe UI\", sans-serif;\n  }\n  * { box-sizing: border-box; }\n  html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; }\n  main { max-width: 1440px; margin: 0 auto; padding: 0 20px 32px; }\n\n  /* Status strip: the one bold element */\n  .strip { background: var(--idle); color: #fff; transition: background .6s; }\n  .strip[data-level=\"0\"] { background: var(--ok); }\n  .strip[data-level=\"1\"] { background: var(--warn); color: var(--ink); }\n  .strip[data-level=\"2\"] { background: var(--alarm); animation: pulse 1.6s ease-in-out infinite; }\n  @keyframes pulse { 50% { background: #9E2F1B; } }\n  @media (prefers-reduced-motion: reduce) { .strip[data-level=\"2\"] { animation: none; } }\n  .strip-inner { max-width: 1440px; margin: 0 auto; padding: 18px 20px 20px;\n                 display: grid; grid-template-columns: 1fr auto; gap: 8px 24px; align-items: end; }\n  .machine { font-size: 15px; opacity: .85; }\n  .verdict { font-family: var(--num); font-weight: 700; font-size: clamp(34px, 5vw, 58px); line-height: 1; margin-top: 4px; }\n  .why { font-size: 16px; margin-top: 8px; min-height: 20px; }\n  .side { text-align: right; font-size: 14px; }\n  .side div + div { margin-top: 6px; }\n  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #fff; opacity: .5; margin-right: 6px; vertical-align: 1px; }\n  .dot.on { opacity: 1; box-shadow: 0 0 0 3px rgba(255,255,255,.25); }\n  .progress { width: 180px; height: 6px; background: rgba(255,255,255,.3); display: inline-block; vertical-align: middle; margin-left: 8px; }\n  .progress i { display: block; height: 100%; width: 0; background: #fff; transition: width .4s; }\n  button { font: 500 14px var(--body); color: inherit; background: transparent; border: 1.5px solid currentColor;\n           padding: 6px 12px; cursor: pointer; border-radius: 3px; }\n  button:hover { background: rgba(255,255,255,.15); }\n  button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }\n\n  /* Readings */\n  .readings { display: grid; grid-template-columns: repeat(6, 1fr); border-bottom: 1px solid var(--rule); margin-top: 20px; }\n  .reading { padding: 14px 16px 16px; border-left: 4px solid var(--idle); background: var(--panel); }\n  .reading + .reading { border-left-width: 4px; }\n  .reading[data-level=\"0\"] { border-left-color: var(--ok); }\n  .reading[data-level=\"1\"] { border-left-color: var(--warn); }\n  .reading[data-level=\"2\"] { border-left-color: var(--alarm); background: #F6E4DF; }\n  .reading h2 { margin: 0; font: 500 14px var(--body); color: var(--steel); }\n  .value { font-family: var(--num); font-weight: 600; font-size: 44px; line-height: 1.05; margin-top: 4px; font-variant-numeric: tabular-nums; }\n  .value small { font-size: 18px; font-weight: 500; color: var(--steel); margin-left: 3px; }\n  .state { font-size: 13px; margin-top: 4px; color: var(--steel); min-height: 34px; }\n  .reading[data-level=\"1\"] .state { color: #8A6400; }\n  .reading[data-level=\"2\"] .state { color: var(--alarm); font-weight: 600; }\n\n  /* Power supply panel */\n  .power { margin-top: 16px; background: var(--panel); border-top: 1px solid var(--rule); padding: 14px 16px 16px; }\n  .power-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }\n  .power-head h3 { margin: 0; font: 600 15px var(--body); }\n  .sim { font-size: 12px; color: var(--steel); border: 1px dashed var(--rule); padding: 2px 8px; border-radius: 2px; }\n  .switch { margin-left: auto; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; }\n  .switch button { min-width: 116px; font-weight: 600; border-radius: 3px; padding: 8px 14px; border: none; color: #fff; background: var(--alarm); }\n  .switch button.off { background: var(--ok); }\n  .switch button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }\n  .pstate { font-weight: 600; }\n  .pstate.on { color: var(--ok); }\n  .pstate.off { color: var(--steel); }\n  .ptiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: var(--rule); margin-top: 12px; }\n  .ptile { background: var(--panel); padding: 10px 12px; }\n  .ptile h4 { margin: 0; font: 500 13px var(--body); color: var(--steel); }\n  .ptile .value { font-size: 34px; }\n  .power[data-on=\"false\"] .ptile .value { color: var(--idle); }\n  .power .box { position: relative; height: 180px; margin-top: 12px; }\n  @media (max-width: 1100px) { .ptiles { grid-template-columns: repeat(3, 1fr); } }\n  @media (max-width: 800px) { .ptiles { grid-template-columns: repeat(2, 1fr); } .switch { margin-left: 0; } }\n\n  /* Charts */\n  .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }\n  .chart { background: var(--panel); padding: 14px 16px 10px; border-top: 1px solid var(--rule); }\n  .chart h3 { margin: 0 0 8px; font: 600 15px var(--body); }\n  .chart p { margin: 0 0 8px; font-size: 13px; color: var(--steel); }\n  .chart .box { position: relative; height: 210px; }\n  .chart.wide { grid-column: 1 / -1; }\n\n  /* Bottom */\n  .bottom { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-top: 16px; }\n  .panel { background: var(--panel); padding: 14px 16px; border-top: 1px solid var(--rule); }\n  .panel h3 { margin: 0 0 10px; font: 600 15px var(--body); }\n  table { width: 100%; border-collapse: collapse; font-size: 14px; }\n  th { text-align: left; font-weight: 500; color: var(--steel); padding: 6px 8px; border-bottom: 1px solid var(--rule); }\n  td { padding: 7px 8px; border-bottom: 1px solid #E1E2DC; vertical-align: top; }\n  td.time { font-variant-numeric: tabular-nums; color: var(--steel); white-space: nowrap; }\n  .tag { display: inline-block; padding: 1px 8px; border-radius: 2px; font-size: 12px; font-weight: 600; color: #fff; background: var(--ok); }\n  .tag.l1 { background: var(--warn); color: var(--ink); }\n  .tag.l2 { background: var(--alarm); }\n  .log { max-height: 300px; overflow-y: auto; }\n  .empty { color: var(--steel); font-size: 14px; padding: 8px; }\n  dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 14px; }\n  dt { color: var(--steel); }\n  dd { margin: 0; font-variant-numeric: tabular-nums; }\n  .note { font-size: 13px; color: var(--steel); margin-top: 12px; line-height: 1.45; }\n\n  @media (max-width: 1100px) { .readings { grid-template-columns: repeat(3, 1fr); } }\n  @media (max-width: 800px) {\n    .charts, .bottom { grid-template-columns: 1fr; }\n    .readings { grid-template-columns: repeat(2, 1fr); }\n    .strip-inner { grid-template-columns: 1fr; }\n    .side { text-align: left; }\n  }\n</style>\n</head>\n<body>\n<header class=\"strip\" id=\"strip\" data-level=\"-1\">\n  <div class=\"strip-inner\">\n    <div>\n      <div class=\"machine\">Machine 1, SiWx917 sensor node</div>\n      <div class=\"verdict\" id=\"verdict\">Waiting for the sensor</div>\n      <div class=\"why\" id=\"why\">Start Node-RED and plug in the board. Readings arrive every 2 seconds.</div>\n    </div>\n    <div class=\"side\">\n      <div><span class=\"dot\" id=\"linkdot\"></span><span id=\"link\">Not connected</span></div>\n      <div id=\"learnrow\">Calibrating <span class=\"progress\"><i id=\"bar\"></i></span></div>\n      <div><button id=\"relearn\" type=\"button\">Calibrate</button></div>\n    </div>\n  </div>\n</header>\n\n<main>\n  <section class=\"readings\" aria-label=\"Current readings\">\n    <article class=\"reading\" id=\"r-temp\" data-level=\"-1\"><h2>Temperature</h2><div class=\"value\"><span>--</span><small>&deg;C</small></div><div class=\"state\">Waiting</div></article>\n    <article class=\"reading\" id=\"r-vib\" data-level=\"-1\"><h2>Vibration</h2><div class=\"value\"><span>--</span><small>g</small></div><div class=\"state\">Waiting</div></article>\n    <article class=\"reading\" id=\"r-snd\" data-level=\"-1\"><h2>Sound level</h2><div class=\"value\"><span>--</span><small>dB</small></div><div class=\"state\">Waiting</div></article>\n    <article class=\"reading\" id=\"r-rot\" data-level=\"-1\"><h2>Rotation</h2><div class=\"value\"><span>--</span><small>&deg;/s</small></div><div class=\"state\">Waiting</div></article>\n    <article class=\"reading\" id=\"r-lux\" data-level=\"-1\"><h2>Light</h2><div class=\"value\"><span>--</span><small>lux</small></div><div class=\"state\">Waiting</div></article>\n    <article class=\"reading\" id=\"r-hum\" data-level=\"-1\"><h2>Humidity</h2><div class=\"value\"><span>--</span><small>%RH</small></div><div class=\"state\">Waiting</div></article>\n  </section>\n\n  <section class=\"power\" id=\"power\" data-on=\"true\" aria-label=\"Machine power supply\">\n    <div class=\"power-head\">\n      <h3>Machine power supply</h3>\n      <span class=\"sim\" title=\"The PZEM-004T module is offline, so these readings are generated around the LED bulb's rating\">Simulated, PZEM-004T offline</span>\n      <div class=\"switch\">\n        Machine is <span class=\"pstate on\" id=\"pstate\">ON</span>\n      </div>\n    </div>\n    <div class=\"ptiles\">\n      <div class=\"ptile\"><h4>Voltage</h4><div class=\"value\"><span id=\"pv\">--</span><small>V</small></div></div>\n      <div class=\"ptile\"><h4>Current</h4><div class=\"value\"><span id=\"pi\">--</span><small>A</small></div></div>\n      <div class=\"ptile\"><h4>Power</h4><div class=\"value\"><span id=\"pp\">--</span><small>W</small></div></div>\n      <div class=\"ptile\"><h4>Energy used</h4><div class=\"value\"><span id=\"pe\">--</span><small>Wh</small></div></div>\n      <div class=\"ptile\"><h4>Frequency</h4><div class=\"value\"><span id=\"pf\">--</span><small>Hz</small></div></div>\n      <div class=\"ptile\"><h4>Power factor</h4><div class=\"value\"><span id=\"ppf\">--</span><small></small></div></div>\n    </div>\n    <div class=\"box\"><canvas id=\"c-power\"></canvas></div>\n  </section>\n\n  <section class=\"charts\" aria-label=\"Trends, last 5 minutes\">\n    <div class=\"chart\"><h3>Temperature</h3><p>Dashed line is the learned normal temperature.</p><div class=\"box\"><canvas id=\"c-temp\"></canvas></div></div>\n    <div class=\"chart\"><h3>Vibration and rotation</h3><p>Zero while still. Any movement after calibration shows here.</p><div class=\"box\"><canvas id=\"c-vib\"></canvas></div></div>\n    <div class=\"chart wide\"><h3>Motion by axis</h3><p>Change from the calibrated rest position. Solid lines are acceleration, dashed lines are rotation.</p><div class=\"box\"><canvas id=\"c-axis\"></canvas></div></div>\n    <div class=\"chart\"><h3>Sound level</h3><p>Louder of the two microphones. Dashed line is the learned normal level.</p><div class=\"box\"><canvas id=\"c-snd\"></canvas></div></div>\n    <div class=\"chart\"><h3>Light and humidity</h3><p>A jump in light inside the enclosure means a cover or door was opened.</p><div class=\"box\"><canvas id=\"c-env\"></canvas></div></div>\n  </section>\n\n  <section class=\"bottom\">\n    <div class=\"panel\">\n      <h3>Events</h3>\n      <div class=\"log\">\n        <table>\n          <thead><tr><th>Time</th><th>Sensor</th><th>Level</th><th>What happened</th></tr></thead>\n          <tbody id=\"events\"><tr><td colspan=\"4\" class=\"empty\">No events yet. Changes in machine state will be listed here.</td></tr></tbody>\n        </table>\n      </div>\n    </div>\n    <div class=\"panel\">\n      <h3>Alarm limits</h3>\n      <dl id=\"limits\"><dt>Loading</dt><dd></dd></dl>\n      <p class=\"note\">Limits are set in the \"Anomaly engine\" node in Node-RED. After moving the board or changing the machine, press Calibrate and keep the board still for one minute.</p>\n    </div>\n  </section>\n</main>\n\n<script>\n(function () {\n  var MAX = 150;                       // 150 points x 2 s = 5 minutes\n  var LEVEL = { \"-2\": \"No data\", \"-1\": \"Calibrating\", \"0\": \"Normal\", \"1\": \"Warning\", \"2\": \"Alarm\" };\n  var VERDICT = { \"-1\": \"Calibrating\", \"0\": \"Running normally\", \"1\": \"Check the machine\", \"2\": \"Anomaly detected\" };\n  var $ = function (id) { return document.getElementById(id); };\n  var charts = {};\n  var ws = null;\n\n  function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }\n\n  function makeChart(id, sets, yTitle, y2Title) {\n    if (typeof Chart === \"undefined\") return null;\n    var scales = {\n      x: { ticks: { maxTicksLimit: 6, color: \"#5B6B75\" }, grid: { color: \"#E1E2DC\" } },\n      y: { title: { display: !!yTitle, text: yTitle, color: \"#5B6B75\" }, ticks: { color: \"#5B6B75\" }, grid: { color: \"#E1E2DC\" } }\n    };\n    if (y2Title) scales.y2 = { position: \"right\", title: { display: true, text: y2Title, color: \"#5B6B75\" }, ticks: { color: \"#5B6B75\" }, grid: { display: false } };\n    return new Chart($(id), {\n      type: \"line\",\n      data: { labels: [], datasets: sets.map(function (s) {\n        return { label: s.label, data: [], borderColor: s.color, backgroundColor: s.color, borderWidth: s.width || 2,\n                 borderDash: s.dash || [], pointRadius: 0, tension: 0.25, yAxisID: s.axis || \"y\" };\n      }) },\n      options: { animation: false, maintainAspectRatio: false, interaction: { mode: \"index\", intersect: false },\n                 plugins: { legend: { labels: { boxWidth: 12, color: \"#1D272D\", font: { family: \"Barlow\" } } } },\n                 scales: scales }\n    });\n  }\n\n  function initCharts() {\n    if (typeof Chart !== \"undefined\") Chart.defaults.font.family = \"Barlow, 'Segoe UI', Arial, sans-serif\";\n    charts.temp = makeChart(\"c-temp\", [\n      { label: \"Temperature (\\u00B0C)\", color: \"#1F5F8B\" },\n      { label: \"Normal\", color: \"#8C9AA3\", dash: [6, 4], width: 1.5 }], \"\\u00B0C\");\n    charts.vib = makeChart(\"c-vib\", [\n      { label: \"Vibration (g)\", color: \"#1D272D\" },\n      { label: \"Rotation (\\u00B0/s)\", color: \"#B08A1E\", axis: \"y2\" }], \"g\", \"\\u00B0/s\");\n    charts.snd = makeChart(\"c-snd\", [\n      { label: \"Sound level (dB)\", color: \"#5E4B8B\" },\n      { label: \"Normal\", color: \"#8C9AA3\", dash: [6, 4], width: 1.5 }], \"dB\");\n    charts.env = makeChart(\"c-env\", [\n      { label: \"Light (lux)\", color: \"#B08A1E\" },\n      { label: \"Humidity (%RH)\", color: \"#6FA3C7\", axis: \"y2\" }], \"lux\", \"%RH\");\n    charts.power = makeChart(\"c-power\", [\n      { label: \"Power (W)\", color: \"#C23B22\" },\n      { label: \"Current (A)\", color: \"#1F5F8B\", axis: \"y2\" }], \"W\", \"A\");\n    if (charts.power) { charts.power.options.scales.y.min = 0; charts.power.options.scales.y.max = 12;\n                        charts.power.options.scales.y2.min = 0; charts.power.options.scales.y2.max = 0.06; }\n    charts.axis = makeChart(\"c-axis\", [\n      { label: \"Accel X (g)\", color: \"#C23B22\" },\n      { label: \"Accel Y (g)\", color: \"#2E8B74\" },\n      { label: \"Accel Z (g)\", color: \"#1F5F8B\" },\n      { label: \"Rotation X (\\u00B0/s)\", color: \"#C23B22\", dash: [5, 4], width: 1.5, axis: \"y2\" },\n      { label: \"Rotation Y (\\u00B0/s)\", color: \"#2E8B74\", dash: [5, 4], width: 1.5, axis: \"y2\" },\n      { label: \"Rotation Z (\\u00B0/s)\", color: \"#1F5F8B\", dash: [5, 4], width: 1.5, axis: \"y2\" }], \"g\", \"\\u00B0/s\");\n    if (charts.env) { charts.env.options.scales.y.beginAtZero = true; charts.env.options.scales.y2.min = 0; charts.env.options.scales.y2.max = 100; }\n  }\n\n  function push(chart, label, values) {\n    if (!chart) return;\n    chart.data.labels.push(label);\n    values.forEach(function (v, i) { chart.data.datasets[i].data.push(v); });\n    if (chart.data.labels.length > MAX) {\n      chart.data.labels.shift();\n      chart.data.datasets.forEach(function (ds) { ds.data.shift(); });\n    }\n    chart.update(\"none\");\n  }\n\n  function setReading(key, value, digits, st) {\n    var el = $(\"r-\" + key);\n    el.querySelector(\".value span\").textContent = (value === null || value === undefined) ? \"--\" : Number(value).toFixed(digits);\n    var level = st ? st.level : -2;\n    el.setAttribute(\"data-level\", level);\n    el.querySelector(\".state\").textContent = st ? (st.level === 0 ? \"Normal\" : st.text) : \"No data\";\n  }\n\n  var powerOn = true;\n  function setPowerUi(on) {\n    powerOn = on;\n    $(\"power\").setAttribute(\"data-on\", on ? \"true\" : \"false\");\n    $(\"pstate\").textContent = on ? \"ON\" : \"OFF\";\n    $(\"pstate\").className = \"pstate \" + (on ? \"on\" : \"off\");\n  }\n  function renderPower(p) {\n    if (!p.power) return;\n    var w = p.power;\n    $(\"pv\").textContent = w.v.toFixed(1);\n    $(\"pi\").textContent = w.i.toFixed(3);\n    $(\"pp\").textContent = w.p.toFixed(2);\n    $(\"pe\").textContent = (w.e * 1000).toFixed(2);\n    $(\"pf\").textContent = w.f.toFixed(2);\n    $(\"ppf\").textContent = w.pf.toFixed(2);\n    setPowerUi(p.powerOn !== false);\n    push(charts.power, fmtTime(p.ts), [w.p, w.i]);\n  }\n\n  function fmtTime(ms) { return new Date(ms).toLocaleTimeString([], { hour: \"2-digit\", minute: \"2-digit\", second: \"2-digit\" }); }\n\n  function renderEvents(list) {\n    var tb = $(\"events\");\n    if (!list || !list.length) return;\n    tb.innerHTML = list.map(function (e) {\n      var cls = e.level > 0 ? \" l\" + e.level : \"\";\n      var tag = e.level === 0 ? \"Info\" : LEVEL[e.level];\n      return \"<tr><td class='time'>\" + fmtTime(e.time) + \"</td><td>\" + e.sensor + \"</td><td><span class='tag\" + cls + \"'>\" + tag +\n             \"</span></td><td>\" + e.text + \"</td></tr>\";\n    }).join(\"\");\n  }\n\n  function renderLimits(c) {\n    if (!c) return;\n    $(\"limits\").innerHTML =\n      \"<dt>Temperature</dt><dd>Warning +\" + c.temp.warnRise + \" \\u00B0C or \" + c.temp.warnAbs + \" \\u00B0C, alarm +\" + c.temp.alarmRise + \" \\u00B0C or \" + c.temp.alarmAbs + \" \\u00B0C</dd>\" +\n      \"<dt>Heating rate</dt><dd>Warning above \" + c.temp.warnRatePerMin + \" \\u00B0C per minute</dd>\" +\n      \"<dt>Vibration</dt><dd>Warning \" + c.vib.warn + \" g, alarm \" + c.vib.alarm + \" g</dd>\" +\n      \"<dt>Rotation</dt><dd>Warning \" + c.rot.warn + \" \\u00B0/s, alarm \" + c.rot.alarm + \" \\u00B0/s</dd>\" +\n      \"<dt>Sound</dt><dd>Warning +\" + c.snd.warnDb + \" dB, alarm +\" + c.snd.alarmDb + \" dB above normal</dd>\" +\n      \"<dt>Light</dt><dd>Warning at \" + c.lux.changeRatio + \"x change from normal</dd>\" +\n      \"<dt>Humidity</dt><dd>Warning above \" + c.hum.warn + \" %RH</dd>\";\n  }\n\n  var limitsShown = false;\n\n  function update(p) {\n    var lvl = p.learning ? -1 : p.overall;\n    $(\"strip\").setAttribute(\"data-level\", lvl);\n    $(\"verdict\").textContent = VERDICT[lvl];\n    var reasons = [];\n    Object.keys(p.s).forEach(function (k) { if (p.s[k].level > 0) reasons.push(p.s[k].text); });\n    $(\"why\").textContent = p.learning\n      ? \"Keep the board still for one minute. Motion is set to zero, then any movement shows up.\"\n      : (reasons.length ? reasons.join(\". \") + \".\" : \"All sensors are within their normal range.\");\n    $(\"learnrow\").style.display = p.learning ? \"\" : \"none\";\n    $(\"bar\").style.width = p.progress + \"%\";\n\n    setReading(\"temp\", p.v.t, 0, p.s.temp);\n    setReading(\"hum\", p.v.h, 0, p.s.hum);\n    setReading(\"lux\", p.v.lux, 0, p.s.lux);\n    setReading(\"vib\", p.v.vib, 2, p.s.vib);\n    setReading(\"rot\", p.v.rot, 1, p.s.rot);\n    setReading(\"snd\", p.v.snd, 1, p.s.snd);\n\n    var t = fmtTime(p.ts);\n    push(charts.temp, t, [p.v.t, p.learning ? null : p.base.t]);\n    push(charts.vib, t, [p.v.vib, p.v.rot]);\n    push(charts.snd, t, [p.v.snd, p.v.snd === null ? null : p.base.snd]);\n    push(charts.env, t, [p.v.lux, p.v.h]);\n    var c = p.v.cal || {};\n    push(charts.axis, t, [c.ax, c.ay, c.az, c.gx, c.gy, c.gz]);\n\n    renderPower(p);\n    renderEvents(p.events);\n    if (!limitsShown) { renderLimits(p.cfg); limitsShown = true; }\n  }\n\n  function setLink(on, text) {\n    $(\"link\").textContent = text;\n    $(\"linkdot\").className = on ? \"dot on\" : \"dot\";\n  }\n\n  var lastData = 0;\n  setInterval(function () {\n    if (ws && ws.readyState === 1 && lastData && Date.now() - lastData > 10000) {\n      setLink(true, \"Connected, no data from the board\");\n    }\n  }, 3000);\n\n  function connect() {\n    var url = (location.protocol === \"https:\" ? \"wss://\" : \"ws://\") + location.host + \"/ws/monitor3\";\n    ws = new WebSocket(url);\n    ws.onopen = function () { setLink(true, \"Connected\"); };\n    ws.onclose = function () { setLink(false, \"Reconnecting\"); setTimeout(connect, 2000); };\n    ws.onmessage = function (ev) {\n      try { var p = JSON.parse(ev.data); lastData = Date.now(); setLink(true, \"Live\"); update(p); }\n      catch (e) { console.log(\"Bad data\", e); }\n    };\n  }\n\n  $(\"relearn\").addEventListener(\"click\", function () {\n    if (ws && ws.readyState === 1) ws.send(\"calibrate\");\n    $(\"verdict\").textContent = VERDICT[\"-1\"];\n    $(\"strip\").setAttribute(\"data-level\", -1);\n    limitsShown = false;\n  });\n\n  initCharts();\n  if (typeof Chart === \"undefined\") {\n    document.querySelectorAll(\".chart .box\").forEach(function (b) {\n      b.innerHTML = \"<p class='empty'>Charts need an internet connection to load. Live readings above still work.</p>\";\n    });\n  }\n  connect();\n})();\n</script>\n</body>\n</html>\n",
+        "output": "str",
+        "x": 400,
+        "y": 280,
+        "wires": [
+            [
+                "b7c0de0000000010"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000010",
+        "type": "http response",
+        "z": "b7c0de0000000000",
+        "name": "",
+        "statusCode": "",
+        "headers": {
+            "content-type": "text/html; charset=utf-8"
+        },
+        "x": 620,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "b7c0de0000000011",
+        "type": "http in",
+        "z": "b7c0de0000000000",
+        "name": "GET /remote",
+        "url": "/remote",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 150,
+        "y": 360,
+        "wires": [
+            [
+                "b7c0de0000000012"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000012",
+        "type": "template",
+        "z": "b7c0de0000000000",
+        "name": "Phone control page",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "html",
+        "syntax": "plain",
+        "template": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">\n<title>Machine control</title>\n<style>\n  :root { --ink: #1D272D; --steel: #5B6B75; --ok: #2E8B74; --alarm: #C23B22; --paper: #E9EAE4; }\n  * { box-sizing: border-box; }\n  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink);\n               font-family: \"Segoe UI\", Roboto, Arial, sans-serif; }\n  main { min-height: 100%; display: flex; flex-direction: column; align-items: center;\n         justify-content: center; gap: 22px; padding: 24px 16px; text-align: center; }\n  h1 { margin: 0; font-size: 20px; font-weight: 600; }\n  .state { font-size: 15px; color: var(--steel); }\n  .state b { font-size: 34px; display: block; color: var(--ink); margin-top: 4px; }\n  #btn { width: min(72vw, 260px); aspect-ratio: 1; border-radius: 50%; border: none; color: #fff;\n         font-size: 26px; font-weight: 700; background: var(--alarm); box-shadow: 0 6px 0 rgba(0,0,0,.18);\n         -webkit-tap-highlight-color: transparent; }\n  #btn.off { background: var(--ok); }\n  #btn:active { transform: translateY(3px); box-shadow: 0 3px 0 rgba(0,0,0,.18); }\n  #btn:disabled { background: #8C9AA3; }\n  .readings { font-size: 15px; color: var(--steel); }\n  .readings span { color: var(--ink); font-weight: 600; }\n  .link { font-size: 13px; color: var(--steel); }\n</style>\n</head>\n<body>\n<main>\n  <h1>Machine 1 power</h1>\n  <div class=\"state\">Machine is <b id=\"state\">--</b></div>\n  <button id=\"btn\" type=\"button\" disabled>Connecting</button>\n  <div class=\"readings\"><span id=\"v\">--</span> V &nbsp; <span id=\"i\">--</span> A &nbsp; <span id=\"p\">--</span> W</div>\n  <div class=\"link\" id=\"link\">Connecting to the monitor</div>\n</main>\n<script>\n(function () {\n  var ws, on = true, $ = function (id) { return document.getElementById(id); };\n  function show(isOn) {\n    on = isOn;\n    $(\"state\").textContent = isOn ? \"ON\" : \"OFF\";\n    $(\"btn\").textContent = isOn ? \"Turn OFF\" : \"Turn ON\";\n    $(\"btn\").className = isOn ? \"\" : \"off\";\n    $(\"btn\").disabled = false;\n  }\n  function connect() {\n    ws = new WebSocket((location.protocol === \"https:\" ? \"wss://\" : \"ws://\") + location.host + \"/ws/monitor3\");\n    ws.onopen = function () { $(\"link\").textContent = \"Connected\"; $(\"btn\").disabled = false; if ($(\"btn\").textContent === \"Connecting\") $(\"btn\").textContent = \"Turn OFF\"; };\n    ws.onclose = function () { $(\"link\").textContent = \"Reconnecting\"; $(\"btn\").disabled = true; setTimeout(connect, 2000); };\n    ws.onmessage = function (e) {\n      try {\n        var d = JSON.parse(e.data);\n        if (d.power) { $(\"v\").textContent = d.power.v.toFixed(1); $(\"i\").textContent = d.power.i.toFixed(3); $(\"p\").textContent = d.power.p.toFixed(2); }\n        show(d.powerOn !== false);\n      } catch (err) {}\n    };\n  }\n  $(\"btn\").addEventListener(\"click\", function () {\n    if (ws && ws.readyState === 1) { ws.send(on ? \"power:off\" : \"power:on\"); $(\"btn\").disabled = true; }\n  });\n  connect();\n})();\n</script>\n</body>\n</html>\n",
+        "output": "str",
+        "x": 400,
+        "y": 360,
+        "wires": [
+            [
+                "b7c0de0000000013"
+            ]
+        ]
+    },
+    {
+        "id": "b7c0de0000000013",
+        "type": "http response",
+        "z": "b7c0de0000000000",
+        "name": "",
+        "statusCode": "",
+        "headers": {
+            "content-type": "text/html; charset=utf-8"
+        },
+        "x": 620,
+        "y": 360,
+        "wires": []
+    }
+]

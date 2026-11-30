@@ -1,0 +1,7 @@
+#CRC Codes for initially generated config files -- do not modify!
+sl_si91x_i2c_init_i2c0_config.h=-1113255343
+sl_si91x_i2c_init_i2c2_config.h=353396656
+sl_si91x_i2s_config.h=1491422207
+sl_si91x_mic_config.h=1688522025
+sl_si91x_si70xx_config.h=182692244
+sl_si91x_veml6035_config.h=-232964144
